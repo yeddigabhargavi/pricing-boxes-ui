@@ -1,0 +1,213 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  padding: 40px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+/* ================= CARD ================= */
+
+.card {
+  position: relative;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition:
+    border 0.3s ease,
+    background 0.3s ease;
+  background: #fff;
+}
+
+/* Active (clicked) card */
+.card.active {
+  border-color: #ff6b82;
+  background-color: #fff5f7;
+}
+
+/* Header layout */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.circle {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #999;
+  border-radius: 50%;
+}
+
+/* Active radio look */
+.card.active .circle {
+  border-color: #ff6b82;
+  background-color: #dd8492;
+}
+
+.unit {
+  font-weight: bold;
+  margin: 0;
+}
+
+.offer {
+  background-color: #ff6b82;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.right {
+  text-align: right;
+}
+
+.price {
+  font-weight: bold;
+  margin: 0;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  margin: 2px 0;
+}
+
+.standard {
+  font-size: 12px;
+  color: #666;
+}
+
+/* ================= EXPAND SECTION ================= */
+
+.expand {
+  display: none;
+  margin-top: 16px;
+  gap: 20px;
+}
+
+/* Show only when active */
+.card.active .expand {
+  display: flex;
+}
+
+.dropdown {
+  display: flex;
+  flex-direction: column;
+}
+
+select {
+  padding: 6px;
+  margin-top: 4px;
+}
+
+/* ================= MOST POPULAR ================= */
+
+.card.popular {
+  border-color: #ff6b82;
+  background-color: #fff5f7;
+}
+
+.popular-tag {
+  position: absolute;
+  top: -12px;
+  right: 12px;
+  background-color: #ff6b82;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.popular-tag::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  right: 10px;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid #ff6b82;
+}
+
+/* ================= FOOTER ================= */
+
+.price-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.free-delivery {
+  color: #ff6b82;
+  font-weight: 700;
+}
+
+.total-amount {
+  font-weight: 600;
+}
+
+.card-box {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+.cart {
+  width: 100%;
+  max-width: 600px;
+  background-color: #ff6b82;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* BOGO HEADER */
+.bogo-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.bogo-wrapper::before,
+.bogo-wrapper::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #c8c8c8;
+}
+
+.bogo-text {
+  padding: 4px 12px;
+  margin: 0 10px;
+  color: #ff6b82;
+  font-weight: 900;
+  font-size: 24px;
+  border-radius: 4px;
+  background: #fff;
+  white-space: nowrap;
+}
